@@ -1,0 +1,7 @@
+DEEPFAKE DETECTION RESULTS
+========================================
+
+Accuracy:  0.9979
+AUC-ROC:   0.9999
+F1 Score:  0.9979
+EER:       0.0022

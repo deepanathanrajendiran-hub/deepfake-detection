@@ -1,0 +1,12 @@
+ABLATION STUDY: Frequency Branch Value
+==================================================
+
+ViT-Only Model:
+  Test Accuracy: 0.9137
+  Test AUC: 0.9763
+
+Full Model (ViT + Frequency):
+  Test Accuracy: 0.9976
+  Test AUC: 0.9999
+
+Frequency Branch Contribution: +0.0236 AUC
